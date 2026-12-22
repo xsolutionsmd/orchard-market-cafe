@@ -52,3 +52,7 @@ The reported mobile-only paella background is removed from the Home slideshow. P
 ## Approved paella proportion correction - October 18, 2026
 
 Derek approved the restored paella preview and requested production promotion. Home again leads with the same authentic paella image on tall screens, using a photo-specific 1.5 horizontal CSS scale and centered cover crop to reduce its elongated appearance. Original image bytes, desktop Lamb/Chicken treatment and the production text-only menu are preserved. Preview product fb5c240 passed application and responsive checks; exact production release and independent verification are recorded in the scoped update evidence.
+
+## December 22, 2026 hosting
+
+The Roost preview is https://orchardcafe-sandbox.xsolutionsmd.com. The dev branch stays in Git with its separate work. The hosting change is limited to disabling its runtime in `ops.yaml`. Check both sites after release.
